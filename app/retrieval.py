@@ -102,7 +102,8 @@ class VectorIndex:
         if self.collection is None or not queries:
             return []
         try:
-            vecs = self.llm.embed(queries)
+            # Short timeout: a slow embedding call must not eat the 30 s turn budget; BM25 still answers.
+            vecs = self.llm.embed(queries, timeout=4.0)
             res = self.collection.query(query_embeddings=vecs, n_results=k)
             return [[int(i) for i in ids] for ids in res["ids"]]
         except Exception as e:  # noqa: BLE001
