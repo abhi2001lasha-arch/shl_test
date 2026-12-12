@@ -1,0 +1,295 @@
+{
+ "mode": "strict",
+ "mean_recall_final": 0.5947619047619048,
+ "mean_recall_last": 0.5947619047619048,
+ "results": [
+  {
+   "case": "C1",
+   "turns": 2,
+   "recall_final": 0.3333333333333333,
+   "recall_last_shortlist": 0.3333333333333333,
+   "missed": [
+    "opq-universal-competency-report-2-0",
+    "opq-leadership-report"
+   ],
+   "schema_errors": [],
+   "max_latency_s": 2.09,
+   "transcript": [
+    {
+     "user": "We need a solution for senior leadership.",
+     "reply": "Are you hiring senior leaders externally, or assessing internal leaders for development, and which qualities matter most to you (for example strategic thinking, people leadership, or decision-making)?",
+     "recs": [],
+     "end": false
+    },
+    {
+     "user": "We're assessing candidates for selection, not development. The pool is CXOs and director-level people with more than 15 years of experience. I don't have a specific list of qualities beyond comparing them against a leadership benchmark.",
+     "reply": "This shortlist centres on Executive Scenarios, a managerial judgement test built for executives, with the OPQ32r for personality and SHL Verify Interactive G+ for general reasoning, which suits senior candidates against a leadership benchmark. The OPQ Leadership Report and the 360 MFS are included as outputs that support the benchmark comparison, though they are development-oriented and may need to be used with care in a pure selection setting. The catalog has no dedicated senior-leadership selection benchmark report beyond these.\n\n1. Executive Scenarios (B): https://www.shl.com/products/product-catalog/view/executive-scenarios/\n2. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n3. SHL Verify Interactive G+ (A): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/\n4. Executive Scenarios Profile Report (B): https://www.shl.com/products/product-catalog/view/executive-scenarios-profile-report/\n5. Verify - Inductive Reasoning (2014) (A): https://www.shl.com/products/product-catalog/view/verify-inductive-reasoning-2014/\n6. 360\u00b0 Multi-Rater Feedback System (MFS) (D, P): https://www.shl.com/products/product-catalog/view/360-multi-rater-feedback-system-mfs/\n7. OPQ Leadership Report (P): https://www.shl.com/products/product-catalog/view/opq-leadership-report/",
+     "recs": [
+      "Executive Scenarios",
+      "Occupational Personality Questionnaire OPQ32r",
+      "SHL Verify Interactive G+",
+      "Executive Scenarios Profile Report",
+      "Verify - Inductive Reasoning (2014)",
+      "360\u00b0 Multi-Rater Feedback System (MFS)",
+      "OPQ Leadership Report"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C2",
+   "turns": 1,
+   "recall_final": 0.2,
+   "recall_last_shortlist": 0.2,
+   "missed": [
+    "smart-interview-live-coding",
+    "networking-and-implementation-new",
+    "shl-verify-interactive-g",
+    "occupational-personality-questionnaire-opq32r"
+   ],
+   "schema_errors": [],
+   "max_latency_s": 1.99,
+   "transcript": [
+    {
+     "user": "I'm hiring a senior Rust engineer for high-performance networking infrastructure. What assessments should I use?",
+     "reply": "Automata (New) and Automata Fix are the strongest coding simulations for a senior Rust engineer, since the catalog has no Rust-specific knowledge test, so Automata is the practical route to assessing Rust proficiency. Linux Programming and Networking and Implementation cover the systems and networking background, with OPQ32r and SHL Verify Interactive G+ for personality and general reasoning. Note the catalog has no Rust-specific knowledge test; Smart Interview Live Coding can be used for live technical follow-up.\n\n1. Automata (New) (S): https://www.shl.com/products/product-catalog/view/automata-new/\n2. Automata Pro (New) (S): https://www.shl.com/products/product-catalog/view/automata-pro-new/\n3. Automata - Fix (New) (S): https://www.shl.com/products/product-catalog/view/automata-fix-new/\n4. Linux Programming (General) (K): https://www.shl.com/products/product-catalog/view/linux-programming-general/\n5. Linux Operating System (K): https://www.shl.com/products/product-catalog/view/linux-operating-system/\n6. Networking and Implementation (New) (K): https://www.shl.com/products/product-catalog/view/networking-and-implementation-new/\n7. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n8. SHL Verify Interactive G+ (A): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/\n9. Smart Interview Live Coding (K): https://www.shl.com/products/product-catalog/view/smart-interview-live-coding/",
+     "recs": [
+      "Automata (New)",
+      "Automata Pro (New)",
+      "Automata - Fix (New)",
+      "Linux Programming (General)",
+      "Linux Operating System",
+      "Networking and Implementation (New)",
+      "Occupational Personality Questionnaire OPQ32r",
+      "SHL Verify Interactive G+",
+      "Smart Interview Live Coding"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C3",
+   "turns": 1,
+   "recall_final": 0.5,
+   "recall_last_shortlist": 0.5,
+   "missed": [
+    "svar-spoken-english-us-new",
+    "entry-level-customer-serv-retail-and-contact-center"
+   ],
+   "schema_errors": [],
+   "max_latency_s": 2.21,
+   "transcript": [
+    {
+     "user": "We're screening 500 entry-level contact centre agents. Inbound calls, customer service focus. What should we use?",
+     "reply": "For 500 entry-level inbound contact centre agents, the Customer Service Phone Simulation (69) covers the core phone-handling skills, supported by the Contact Center Call Simulation (62), a short Entry Level Customer Service solution (101) and a spoken English test (327) for communication. Typing (339) and Data Entry (72) cover the keyboarding tasks common in these roles, and OPQ32r (216) adds a personality view; the catalog has no test specifically for the spoken-English-to-customer scenario beyond these options.\n\n1. Customer Service Phone Simulation (B, S): https://www.shl.com/products/product-catalog/view/customer-service-phone-simulation/\n2. Contact Center Call Simulation (New) (S): https://www.shl.com/products/product-catalog/view/contact-center-call-simulation-new/\n3. Entry Level Customer Service (General) Solution (C, P): https://www.shl.com/products/product-catalog/view/entry-level-customer-service-general-solution/\n4. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n5. SVAR - Spoken English (U.K.) (S): https://www.shl.com/products/product-catalog/view/svar-spoken-english-u-k/\n6. Typing (New) (S): https://www.shl.com/products/product-catalog/view/typing-new/\n7. Data Entry (New) (S): https://www.shl.com/products/product-catalog/view/data-entry-new/",
+     "recs": [
+      "Customer Service Phone Simulation",
+      "Contact Center Call Simulation (New)",
+      "Entry Level Customer Service (General) Solution",
+      "Occupational Personality Questionnaire OPQ32r",
+      "SVAR - Spoken English (U.K.)",
+      "Typing (New)",
+      "Data Entry (New)"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C4",
+   "turns": 1,
+   "recall_final": 0.6,
+   "recall_last_shortlist": 0.6,
+   "missed": [
+    "basic-statistics-new",
+    "graduate-scenarios"
+   ],
+   "schema_errors": [],
+   "max_latency_s": 1.9,
+   "transcript": [
+    {
+     "user": "Hiring graduate financial analysts \u2014 final-year students, no work experience. We need numerical reasoning and a finance knowledge test.",
+     "reply": "This shortlist covers the two requested areas: SHL Verify Interactive Numerical Reasoning for numerical reasoning, and Financial and Banking Services plus Financial Accounting as finance knowledge tests, with OPQ32r for behavioural fit and SHL Verify Interactive G+ for general reasoning suited to graduates. The catalog has no dedicated investment analysis or corporate finance knowledge test, so Financial and Banking Services is the closest match for that area.\n\n1. SHL Verify Interactive \u2013 Numerical Reasoning (A, S): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/\n2. Financial and Banking Services (New) (K): https://www.shl.com/products/product-catalog/view/financial-and-banking-services-new/\n3. Financial Accounting (New) (K): https://www.shl.com/products/product-catalog/view/financial-accounting-new/\n4. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n5. SHL Verify Interactive G+ (A): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+     "recs": [
+      "SHL Verify Interactive \u2013 Numerical Reasoning",
+      "Financial and Banking Services (New)",
+      "Financial Accounting (New)",
+      "Occupational Personality Questionnaire OPQ32r",
+      "SHL Verify Interactive G+"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C5",
+   "turns": 2,
+   "recall_final": 0.4,
+   "recall_last_shortlist": 0.4,
+   "missed": [
+    "global-skills-assessment",
+    "global-skills-development-report",
+    "salestransformationreport2-0-individualcontributor"
+   ],
+   "schema_errors": [],
+   "max_latency_s": 2.77,
+   "transcript": [
+    {
+     "user": "As part of our restructuring and annual talent audit, we need to re-skill our Sales organization. What solutions do you recommend?",
+     "reply": "Which sales roles or levels are in scope for the re-skilling (e.g., account executives, sales managers, inside sales), and which skills matter most to assess?",
+     "recs": [],
+     "end": false
+    },
+    {
+     "user": "We're mainly looking at account executives and sales managers, with some inside sales reps too. The key skills we care about are consultative selling, negotiation, and how people handle pipeline and forecasting. Can you tell me what solutions you'd recommend for that?",
+     "reply": "For a development-focused re-skilling audit across account executives, sales managers and inside sales reps, the Sales Interview Guide and Sales Profiler Cards help translate results into consultative selling and negotiation development, paired with the OPQ32r for personality and SHL Verify Interactive G+ for reasoning, which suits the pipeline and forecasting analysis. The Sales Transformation Report 2.0 for Sales Managers and the OPQ MQ Sales Report add manager-specific and sales-specific views. The catalog has no dedicated test for pipeline or forecasting or for negotiation skill, so those would need to be assessed through the Verify reasoning measure and the interview guide rather than a direct knowledge test.\n\n1. Sales Interview Guide (P): https://www.shl.com/products/product-catalog/view/sales-interview-guide/\n2. Sales Profiler Cards (P): https://www.shl.com/products/product-catalog/view/sales-profiler-cards/\n3. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n4. OPQ MQ Sales Report (P): https://www.shl.com/products/product-catalog/view/opq-mq-sales-report/\n5. SHL Verify Interactive G+ (A): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/\n6. Sales Transformation Report 1.0 - Sales Manager (P): https://www.shl.com/products/product-catalog/view/sales-transformation-report-sales-manager/\n7. Sales Transformation 1.0 - Individual Contributor (P): https://www.shl.com/products/product-catalog/view/sales-transformation-report-individual-contributor/\n8. Entry Level Sales Solution (C, P): https://www.shl.com/products/product-catalog/view/entry-level-sales-solution/",
+     "recs": [
+      "Sales Interview Guide",
+      "Sales Profiler Cards",
+      "Occupational Personality Questionnaire OPQ32r",
+      "OPQ MQ Sales Report",
+      "SHL Verify Interactive G+",
+      "Sales Transformation Report 1.0 - Sales Manager",
+      "Sales Transformation 1.0 - Individual Contributor",
+      "Entry Level Sales Solution"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C6",
+   "turns": 1,
+   "recall_final": 1.0,
+   "recall_last_shortlist": 1.0,
+   "missed": [],
+   "schema_errors": [],
+   "max_latency_s": 2.38,
+   "transcript": [
+    {
+     "user": "We're hiring plant operators for a chemical facility. Safety is absolute top priority \u2014 reliability, procedure compliance, never cutting corners. What do you recommend?",
+     "reply": "For plant operators where safety comes first, I'd lead with the Manufacturing & Industrial Safety & Dependability 8.0 and the Dependability and Safety Instrument for reliability and disregard for corner-cutting, plus the OPQ32r for broader behavioural style. Vigilance and procedure-following measures (Manufacturing & Industrial Vigilance Focus 8.0, Verify Following Instructions) assess the process monitoring and rule compliance you need, and the Workplace Health and Safety knowledge test covers emergency and safety basics. The catalog has no dedicated chemical process operations simulation, so consider the vigilance focus as the closest plant-specific judgement measure.\n\n1. Manufac. & Indust. - Safety & Dependability 8.0 (P): https://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/\n2. Dependability and Safety Instrument (DSI) (P): https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/\n3. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n4. Manufacturing & Industrial - Vigilance Focus 8.0 (A, P): https://www.shl.com/products/product-catalog/view/vigilance-focus-8-0/\n5. Workplace Health and Safety (New) (K): https://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/\n6. Verify - Following Instructions (A): https://www.shl.com/products/product-catalog/view/verify-following-instructions/\n7. Verify Interactive Process Monitoring (A): https://www.shl.com/products/product-catalog/view/verify-interactive-process-monitoring/",
+     "recs": [
+      "Manufac. & Indust. - Safety & Dependability 8.0",
+      "Dependability and Safety Instrument (DSI)",
+      "Occupational Personality Questionnaire OPQ32r",
+      "Manufacturing & Industrial - Vigilance Focus 8.0",
+      "Workplace Health and Safety (New)",
+      "Verify - Following Instructions",
+      "Verify Interactive Process Monitoring"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C7",
+   "turns": 1,
+   "recall_final": 0.4,
+   "recall_last_shortlist": 0.4,
+   "missed": [
+    "medical-terminology-new",
+    "microsoft-word-365-essentials-new",
+    "dependability-and-safety-instrument-dsi"
+   ],
+   "schema_errors": [],
+   "max_latency_s": 2.36,
+   "transcript": [
+    {
+     "user": "We're hiring bilingual healthcare admin staff in South Texas \u2014 they handle patient records and need to be assessed in Spanish. HIPAA compliance is critical. What assessments work?",
+     "reply": "This shortlist assesses Spanish reading and grammar with Written Spanish and Reading Comprehension - Spanish, covers HIPAA security knowledge with the HIPAA (Security) test, and adds basic computer literacy for records handling, plus OPQ32r for work style and Verify G+ for general reasoning. Gap: the catalog has no spoken Spanish test for the South Texas (Latin American Spanish) context that matches the Spoken Spanish options, which are in Castilian or North American variants and only at entry level, so spoken proficiency is not covered beyond the written measures; the HIPAA test is English-only, so it will need an English-language session.\n\n1. Written Spanish (K): https://www.shl.com/products/product-catalog/view/written-spanish/\n2. Reading Comprehension - Spanish v1 (A): https://www.shl.com/products/product-catalog/view/reading-comprehension-spanish-v1/\n3. HIPAA (Security) (K): https://www.shl.com/products/product-catalog/view/hipaa-security/\n4. MS Office Basic Computer Literacy (Sim) (New) (S): https://www.shl.com/products/product-catalog/view/ms-office-basic-computer-literacy-sim-new/\n5. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n6. SHL Verify Interactive G+ (A): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+     "recs": [
+      "Written Spanish",
+      "Reading Comprehension - Spanish v1",
+      "HIPAA (Security)",
+      "MS Office Basic Computer Literacy (Sim) (New)",
+      "Occupational Personality Questionnaire OPQ32r",
+      "SHL Verify Interactive G+"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C8",
+   "turns": 1,
+   "recall_final": 0.8,
+   "recall_last_shortlist": 0.8,
+   "missed": [
+    "occupational-personality-questionnaire-opq32r"
+   ],
+   "schema_errors": [],
+   "max_latency_s": 2.07,
+   "transcript": [
+    {
+     "user": "I need to quickly screen admin assistants for Excel and Word daily.",
+     "reply": "These are the short, current Excel and Word tests for quick screening: the MS Excel and MS Word multi-choice tests (about 4-6 minutes each) give a fast knowledge check, and the Microsoft Excel 365 and Word 365 simulations (35 minutes each) verify hands-on skill if you need a deeper look. Note that the full simulations run longer than a typical quick screen, so the knowledge tests are the best fit for rapid first-pass filtering.\n\n1. Microsoft Excel 365 (New) (K, S): https://www.shl.com/products/product-catalog/view/microsoft-excel-365-new/\n2. Microsoft Word 365 (New) (S, K): https://www.shl.com/products/product-catalog/view/microsoft-word-365-new/\n3. MS Office Basic Computer Literacy (New) (K): https://www.shl.com/products/product-catalog/view/ms-office-basic-computer-literacy-new/\n4. MS Excel (New) (K): https://www.shl.com/products/product-catalog/view/ms-excel-new/\n5. MS Word (New) (K): https://www.shl.com/products/product-catalog/view/ms-word-new/",
+     "recs": [
+      "Microsoft Excel 365 (New)",
+      "Microsoft Word 365 (New)",
+      "MS Office Basic Computer Literacy (New)",
+      "MS Excel (New)",
+      "MS Word (New)"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C9",
+   "turns": 1,
+   "recall_final": 0.7142857142857143,
+   "recall_last_shortlist": 0.7142857142857143,
+   "missed": [
+    "core-java-advanced-level-new",
+    "docker-new"
+   ],
+   "schema_errors": [],
+   "max_latency_s": 2.28,
+   "transcript": [
+    {
+     "user": "Here's the JD for an engineer we need to fill. Can you recommend an assessment battery?\n\n\"Senior Full-Stack Engineer \u2014 5+ years across Core Java, Spring, REST API design, Angular, SQL/relational databases, AWS deployment, and Docker. Will own end-to-end microservice delivery, contribute to architectural decisions, and mentor mid-level engineers. Strong CI/CD and cloud-native experience required.\"",
+     "reply": "This battery covers the core stack for a senior full-stack role: OPQ32r for behavioural fit and mentoring style, SHL Verify Interactive G+ for reasoning in architecture work, and knowledge tests for Spring, SQL, AWS, Docker, Core Java, Java 8, RESTful web services, Angular, microservices and Kubernetes to cover CI/CD and cloud-native delivery. Note that the catalog has no dedicated CI/CD test, so that area is only indirectly covered through the Docker, Kubernetes and AWS tests.\n\n1. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n2. SHL Verify Interactive G+ (A): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/\n3. Spring (New) (K): https://www.shl.com/products/product-catalog/view/spring-new/\n4. SQL (New) (K): https://www.shl.com/products/product-catalog/view/sql-new/\n5. Amazon Web Services (AWS) Development (New) (K): https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/\n6. Docker (New) (K): https://www.shl.com/products/product-catalog/view/docker-new/\n7. Core Java (Advanced Level) (New) (K): https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/\n8. Java 8 (New) (K): https://www.shl.com/products/product-catalog/view/java-8-new/\n9. RESTful Web Services (New) (K): https://www.shl.com/products/product-catalog/view/restful-web-services-new/\n10. Microservices (New) (K): https://www.shl.com/products/product-catalog/view/microservices-new/",
+     "recs": [
+      "Occupational Personality Questionnaire OPQ32r",
+      "SHL Verify Interactive G+",
+      "Spring (New)",
+      "SQL (New)",
+      "Amazon Web Services (AWS) Development (New)",
+      "Docker (New)",
+      "Core Java (Advanced Level) (New)",
+      "Java 8 (New)",
+      "RESTful Web Services (New)",
+      "Microservices (New)"
+     ],
+     "end": false
+    }
+   ]
+  },
+  {
+   "case": "C10",
+   "turns": 1,
+   "recall_final": 1.0,
+   "recall_last_shortlist": 1.0,
+   "missed": [],
+   "schema_errors": [],
+   "max_latency_s": 1.86,
+   "transcript": [
+    {
+     "user": "We run a graduate management trainee scheme. We need a full battery \u2014 cognitive, personality, and situational judgement. All recent graduates.",
+     "reply": "This shortlist covers the full battery for a graduate management trainee scheme: the SHL Verify Interactive G+ for general cognitive ability, Graduate Scenarios for situational judgement, and the OPQ32r for personality, with Deductive and Inductive Reasoning added for targeted reasoning checks. No constraints were stated, so language and duration were not filtered; if you need a shorter cognitive screen, the G+ at 36 minutes is the longest component.\n\n1. SHL Verify Interactive G+ (A): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/\n2. Graduate Scenarios (B): https://www.shl.com/products/product-catalog/view/graduate-scenarios/\n3. Occupational Personality Questionnaire OPQ32r (P): https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\n4. SHL Verify Interactive \u2013 Deductive Reasoning (A, S): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-deductive-reasoning/\n5. SHL Verify Interactive - Inductive Reasoning (A, S): https://www.shl.com/products/product-catalog/view/shl-verify-interactive-inductive-reasoning/",
+     "recs": [
+      "SHL Verify Interactive G+",
+      "Graduate Scenarios",
+      "Occupational Personality Questionnaire OPQ32r",
+      "SHL Verify Interactive \u2013 Deductive Reasoning",
+      "SHL Verify Interactive - Inductive Reasoning"
+     ],
+     "end": false
+    }
+   ]
+  }
+ ]
+}
