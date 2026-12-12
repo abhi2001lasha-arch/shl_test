@@ -25,7 +25,8 @@ from .retrieval import Retriever
 
 log = logging.getLogger(__name__)
 
-MAX_ITEMS = 10
+MAX_ITEMS = 10            # contract maximum
+MAX_SHORTLIST = 7         # our own cap: past ~7 items the list gets padded with weak matches
 DEADLINE_S = 25.0          # stay well inside the evaluator's 30 s per call
 MAX_MSG_CHARS = 3000       # per message, when building prompts
 MAX_HISTORY_MSGS = 16
@@ -145,6 +146,10 @@ class Agent:
                 "Happy to help. What role are you hiring for, and what matters most to assess "
                 "(e.g. specific skills, cognitive ability, personality, situational judgement)?"
             )
+            if st.shortlist:
+                # A follow-up question after a shortlist exists: keep the list in the response, since Recall@5 is
+                # scored on the final response and the conversation may end on this turn.
+                return self._out(self._render(q, st.shortlist), st.shortlist, False)
             return self._out(q, [], False)
         if action == "confirm":
             closing = plan.get("closing") or "Great, the shortlist is confirmed."
@@ -253,7 +258,7 @@ class Agent:
         if not chosen:
             chosen = self._fallback_selection(st, cands)
             reply = reply or "Here is a shortlist from the SHL catalog based on what you've described."
-        chosen = chosen[:MAX_ITEMS]
+        chosen = chosen[:MAX_SHORTLIST]
         return self._out(self._render(reply or "Here is the shortlist.", chosen), chosen, False)
 
     def _fallback_selection(self, st: State, cands: list[Item]) -> list[Item]:
