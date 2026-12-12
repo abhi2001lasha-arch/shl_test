@@ -5,7 +5,7 @@ A stateless FastAPI service (`GET /health`, `POST /chat`). Each `/chat` call reb
 from the history, runs a **planner** LLM call that decides the next action (clarify / recommend / compare /
 refuse / confirm) and writes catalog-vocabulary search queries, retrieves candidates with **hybrid search**
 (BM25 + Chroma vectors, fused with reciprocal rank fusion), and then runs either a **selector** call (picks and
-orders up to 7 items by candidate id; the contract allows 10, but past ~7 the model padded lists with weak matches) or a **comparer** call (answers using only the full catalog records of the
+orders up to 7 items by candidate id; beyond 7 lists got padded) or a **comparer** call (answers using only the full catalog records of the
 named products). Contract rules are enforced in code, not left to the model.
 
 ## Stack and why
@@ -25,10 +25,10 @@ no server-side state. Clarifying questions asked and user turns are counted from
 | Concern | How it is handled |
 |---|---|
 | Vague first message | Planner chooses `clarify`; a code check also blocks a turn-1 shortlist when the user text has no content words beyond generic ones ("I need an assessment"). |
-| Over-asking | Code caps clarifying questions at 2 and forces a shortlist from user turn 4 on (simulated users end once they get a shortlist; the cap is 8 turns). |
-| Recommend / refine | Planner consolidates all requirements and add/drop instructions into one paragraph plus 2-6 search queries; selector picks only from candidate ids. Current shortlist items, items named in the message, and two general-purpose instruments (OPQ32r, Verify Interactive G+) are always in the candidate pool. |
-| Compare | Named products are resolved by URL, exact name or alias (OPQ, GSA, DSI, Verify G+...), and their full catalog records are the only facts the comparer may use. |
-| Off-topic / legal / injection | Regex guard for obvious injection (no LLM call); planner refuses general HR advice, legal interpretation and other vendors. Refusals return `recommendations: []`. Knowledge of a regulation (e.g. a HIPAA test) is treated as assessable, not as a legal question. |
+| Over-asking | Code caps clarifying questions at 2 and forces a shortlist from user turn 4 on (the simulated user stops at the first shortlist). |
+| Recommend / refine | Planner folds all requirements and add/drop instructions into one paragraph plus 2-6 search queries. The current shortlist, named items and two general instruments (OPQ32r, Verify Interactive G+) are always candidates. |
+| Compare | Products resolved by URL, name or alias (OPQ, GSA, DSI...); their catalog records are the comparer's only facts. |
+| Off-topic / legal / injection | Regex guard for obvious injection (no LLM call); planner refuses general HR advice, legal interpretation and other vendors. Refusals return `recommendations: []`. |
 | Final-response recall | Compare, confirm and post-shortlist questions re-send the current shortlist, because Recall@5 scores the final response. |
 | Hallucinated items/URLs | Selector returns ids, validated against the candidate set; names, URLs and `test_type` come from the catalog record. Non-catalog URLs are stripped from reply text. |
 | Failures | Planner failure → heuristic plan; selector failure → retrieval-ranked fallback; any exception → schema-valid reply. `/health` never depends on the LLM; the vector index loads in a background thread. |
@@ -40,14 +40,13 @@ no server-side state. Clarifying questions asked and user turns are counted from
   small and focused.
 - Candidates are shown as compact cards: id, name, test type, duration, job levels, languages, a "REPORT" flag
   for outputs of other instruments, and a 220-char description. About 35-45 cards per call.
-- Selector rules encode catalog structure rather than test answers: candidate-facing instruments before reports
-  (a report only with its source instrument), current versions before legacy ones, respect language/duration
-  constraints, explicitly requested items first, and only the first five positions are scored.
+- Selector rules encode catalog structure, not test answers: requested items first, instruments before reports,
+  current versions first, language/duration constraints respected; only the top five are scored.
 
 ## Something unexpected: the gateway firewall
 The LiteLLM gateway returns HTTP 403 for text that looks like PHP calls: `system (`, `exec (`, `eval (`, and
 `${jndi:`. Real catalog names trigger it ("Statistical Analysis System (New)", "Operating System (OS)"), which
-first broke index building and would silently break any chat call whose candidate list contained them.
+broke index building and would silently break chat calls containing them.
 `defuse()` rewrites these patterns before every request ("System - (New)"), a harder rewrite is retried on a
 403, and the defused text is what is embedded and stored as the Chroma document.
 
