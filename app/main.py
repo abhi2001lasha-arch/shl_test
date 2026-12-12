@@ -5,7 +5,10 @@ import logging
 import threading
 from contextlib import asynccontextmanager
 
+from pathlib import Path
+
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
 from fastapi.concurrency import run_in_threadpool
 from pydantic import BaseModel, Field
 
@@ -60,6 +63,15 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(title="SHL Assessment Recommender", lifespan=lifespan)
+
+
+UI_FILE = Path(__file__).resolve().parent / "static" / "index.html"
+
+
+@app.get("/", include_in_schema=False)
+def ui() -> FileResponse:
+    """Small chat page for manual testing; it calls POST /chat with the full history like the evaluator."""
+    return FileResponse(UI_FILE)
 
 
 @app.get("/health", response_model=HealthResponse)
