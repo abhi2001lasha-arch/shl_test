@@ -55,6 +55,24 @@ _AFFIRM_RE = re.compile(
 )
 
 
+def version_family(name: str) -> str:
+    """Key shared by old and new versions of one test ("Verify - G+" / "SHL Verify Interactive G+").
+    Checked against the catalog: only genuine version pairs collide."""
+    n = re.sub(r"\(new\)|\bshl\b|\binteractive\b", "", name.lower())
+    return re.sub(r"[^a-z0-9+#]", "", n)
+
+
+def drop_duplicate_versions(items: list) -> list:
+    """Keep the first item of each version family, so a shortlist never lists one test twice."""
+    seen, out = set(), []
+    for it in items:
+        key = version_family(it.name)
+        if key not in seen:
+            seen.add(key)
+            out.append(it)
+    return out
+
+
 @dataclass
 class Msg:
     role: str
@@ -258,7 +276,7 @@ class Agent:
         if not chosen:
             chosen = self._fallback_selection(st, cands)
             reply = reply or "Here is a shortlist from the SHL catalog based on what you've described."
-        chosen = chosen[:MAX_SHORTLIST]
+        chosen = drop_duplicate_versions(chosen)[:MAX_SHORTLIST]
         return self._out(self._render(reply or "Here is the shortlist.", chosen), chosen, False)
 
     def _fallback_selection(self, st: State, cands: list[Item]) -> list[Item]:

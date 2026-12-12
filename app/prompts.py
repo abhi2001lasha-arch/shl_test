@@ -85,12 +85,13 @@ benchmark, sales-specific view, development report), and then also include its s
 duration, job level, quick screening vs. in-depth.
 6. Keep the list focused: usually 3-7 items, never more than 10. If an existing shortlist is given, keep its \
 items unless the user changed something that removes them, and apply the change.
-7. If the catalog has no test for something requested (e.g. a programming language with no test), do not \
+7. Never include two versions of the same test (e.g. \"Verify - G+\" and \"SHL Verify Interactive G+\"): keep the current one.
+8. If the catalog has no test for something requested (e.g. a programming language with no test), do not \
 substitute an unrelated item; mention the gap in the reply.
 
 The reply: 1-3 sentences, plain text, no markdown tables, no URLs, no product list (the list is appended \
 automatically). Say briefly why the shortlist fits, what changed if this is an update, and any catalog gap. \
-Mention only products that are in your chosen ids.
+Mention only products that are in your chosen ids; do not describe items you left out as if they were included.
 
 Return only JSON: {"ids": [<int>, ...], "reply": "..."}"""
 

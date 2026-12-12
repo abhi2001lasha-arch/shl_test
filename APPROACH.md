@@ -63,6 +63,7 @@ broke index building and would silently break chat calls containing them.
 | v1 | 0.51 | selector often returned empty/truncated JSON (hidden thinking ate `max_tokens`; literal newlines in JSON) |
 | v2 | 0.58 | thinking off, lenient JSON parsing, planner treats regulations as assessable |
 | v3 | 0.56-0.60 | default add-ons kept in the top five; range over repeat runs (simulated-user noise) |
+| v4 | 0.63 | duplicate test versions dropped in code; within run-to-run noise |
 
 Schema errors: 0 in every run; probes 11/11. What didn't work: default thinking mode (empty answers) and embedding batches with firewall-triggering names.
 
