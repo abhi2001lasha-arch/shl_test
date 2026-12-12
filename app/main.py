@@ -1,4 +1,4 @@
-"""FastAPI entry point: GET /health and POST /chat (schema per CONTRACT.md section 4)."""
+"""FastAPI entry point: GET /health and POST /chat (schema per the SHL starter-repo contract)."""
 from __future__ import annotations
 
 import logging

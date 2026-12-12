@@ -1,4 +1,4 @@
-"""Rebuild the committed Chroma index (CONTRACT.md section 5, option A).
+"""Rebuild the committed Chroma index (SHL contract, retrieval option A: committed index).
 
 Usage: OPENAI_API_KEY=... OPENAI_BASE_URL=... python scripts/build_index.py
 Embeds data/shl_product_catalog.json with text-embedding-3-small into index/chroma/.

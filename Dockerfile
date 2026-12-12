@@ -12,5 +12,5 @@ COPY index ./index
 COPY scripts ./scripts
 
 EXPOSE 8000
-# Shell form so $PORT expands at runtime (CONTRACT.md 3.2).
+# Shell form so $PORT expands at runtime (required by the SHL contract).
 CMD uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}

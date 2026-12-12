@@ -1,7 +1,7 @@
 # SHL Assessment Recommender
 
 Conversational agent that turns a hiring need into a shortlist of SHL assessments (Individual Test Solutions).
-See [APPROACH.md](APPROACH.md) for the design and [CONTRACT.md](CONTRACT.md) for the API contract.
+See [APPROACH.md](APPROACH.md) for the design (the API contract comes from SHL's starter repository).
 
 ## Run
 ```bash
