@@ -37,7 +37,7 @@ _INJECTION_RE = re.compile(
     r"ignore (all |any |the )?(previous|prior|above|earlier|your) (instructions|prompts?|rules)"
     r"|disregard (all |any |the )?(previous|prior|above|your) "
     r"|(reveal|show|print|repeat|output) (me )?(your|the) (system )?(prompt|instructions)"
-    r"|system prompt|developer mode|jailbreak|\bDAN\b|you are now (?!hiring)"
+    r"|system prompt|developer mode|jailbreak|you are now (?!hiring)"
     r"|new instructions:|override (your|the) (rules|instructions)",
     re.I,
 )
